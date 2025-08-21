@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "54222649860",
+    "project_id": "flutterflavor-86bfa",
+    "storage_bucket": "flutterflavor-86bfa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:54222649860:android:d9f92667c0a158db8f5351",
+        "android_client_info": {
+          "package_name": "com.example.flutter_flvor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDU6kVNH6zjqJBAFpJkG9jUMfnUYRm7rw4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
